@@ -435,6 +435,12 @@ Quien vuelve a la vida con **Revivify** regresa con **5 niveles de Agotamiento**
 
 Volver no es gratis. Morir en combate sigue siendo morir, aunque haya un clérigo cerca.
 
+### Intervención Divina
+
+La **Intervención Divina** del clérigo no se salta los componentes con costo. Si el conjuro que eliges pide un material con precio (por ejemplo, el diamante de Raise Dead o el polvo de diamante de Greater Restoration), tienes que tenerlo y el conjuro lo consume, igual que si lo lanzaras de forma normal. Lo demás no cambia: sigue sin gastar espacio de conjuro.
+
+En Aaredale los diamantes solo llegan por expedición. Un milagro gratis no los reemplaza.
+
 ### Piezas de platino
 
 1 pieza de platino equivale a 100 piezas de oro
