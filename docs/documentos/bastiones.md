@@ -43,8 +43,13 @@ Puedes construir instalaciones especiales **por encima** de las que te da tu niv
 - **Licencia de funcionamiento:** al terminar la obra, para que la instalación empiece a operar. Una ampliación no la necesita de nuevo.
 - **Tributo por excedente:** se paga al pedir la licencia de construcción, a las arcas de la Lanza o a la ciudad.
 
-!!! pendiente "Por completar (DM)"
-    Costo de las licencias de construcción y de funcionamiento, y monto del tributo por excedente.
+| Pago | Cuánto | Cuándo |
+|---|---|---|
+| Licencia de construcción | 10 % del costo en oro de la obra | Al pedir el permiso, antes de empezar |
+| Tributo por excedente | 10 % del costo en oro de la obra | Junto con la licencia de construcción |
+| Licencia de funcionamiento | 4 turnos de mantenimiento de su rango: 100 po (T2-A), 200 po (T2-B), 400 po (T3), 1.000 po (T4) | Al terminar la obra. Las ampliaciones no la pagan |
+
+Por ejemplo, una instalación Amplia de Tier 2-A cuesta 4.000 po de obra + 400 po de licencia + 400 po de tributo + 100 po de funcionamiento, además de los 20 PR y 12 PT.
 
 ### Construir desde cero
 
@@ -76,6 +81,62 @@ Esta tabla es solo para las instalaciones adicionales. Las que te da tu nivel si
 - **Durante la obra:** si construyes desde cero, la instalación no funciona hasta terminar y tener su licencia de funcionamiento. Si amplías, sigue funcionando con su tamaño actual hasta que termine la obra.
 - **Una obra a la vez:** no puedes empezar otra construcción o ampliación hasta terminar la que tienes en curso.
 - **Mantenimiento:** se paga al inicio de cada turno de Bastión (tabla de arriba). Si no lo pagas, la instalación queda inactiva hasta saldar la deuda.
+
+## Catálogo de instalaciones especiales
+
+Estas son las instalaciones especiales del **Dungeon Master's Guide 2024**, por el nivel en que se desbloquean. Los requisitos, tamaños y órdenes completos están en el manual. Las de facción están en *Heroes of Faerûn*, capítulo 6.
+
+| Nivel | Instalación | Para qué sirve |
+|---|---|---|
+| 5 | Arcane Study (Estudio arcano) | Fabricar canalizadores arcanos, libros y objetos mágicos arcanos |
+| 5 | Armory (Armería) | Equipar a tus defensores para que resistan mejor los ataques |
+| 5 | Barrack (Barracones) | Reclutar defensores. Se puede repetir |
+| 5 | Garden (Jardín) | Cosechar hierbas, comida, flores o veneno, según el tipo de jardín |
+| 5 | Library (Biblioteca) | Investigar un tema y conseguir información |
+| 5 | Sanctuary (Santuario) | Fabricar canalizadores sagrados y conseguir un amuleto de curación |
+| 5 | Smithy (Herrería) | Fabricar armas, armaduras y objetos de metal |
+| 5 | Storehouse (Almacén) | Comprar y guardar mercancía para revenderla |
+| 5 | Workshop (Taller) | Fabricar con herramientas de artesano; mejora los descansos cortos |
+| 9 | Gaming Hall (Casa de juego) | Ganar oro con apuestas |
+| 9 | Greenhouse (Invernadero) | Cosechar hierbas raras, venenos y frutas mágicas |
+| 9 | Laboratory (Laboratorio) | Fabricar pociones, venenos y suministros de alquimista |
+| 9 | Sacristy (Sacristía) | Fabricar agua bendita y objetos mágicos sagrados |
+| 9 | Scriptorium (Scriptorium) | Copiar libros, mapas y pergaminos de conjuro |
+| 9 | Stable (Establo) | Criar y vender monturas y animales |
+| 9 | Teleportation Circle (Círculo de teletransporte) | Un círculo permanente y reclutar a un lanzador de conjuros |
+| 9 | Theater (Teatro) | Montar obras que dan dados de ventaja a quien participa |
+| 9 | Training Area (Área de entrenamiento) | Entrenar: da beneficios a ti y a tus defensores |
+| 9 | Trophy Room (Sala de trofeos) | Investigar tus trofeos en busca de lore o un objeto útil |
+| 13 | Archive (Archivo) | Investigar a fondo; guarda libros de referencia |
+| 13 | Meditation Chamber (Cámara de meditación) | Ventaja en salvaciones durante días |
+| 13 | Menagerie (Casa de fieras) | Criaturas que defienden el Bastión |
+| 13 | Observatory (Observatorio) | Leer las estrellas: puede dar Inspiración Heroica u otros beneficios |
+| 13 | Pub (Taberna) | Reunir información y rumores |
+| 13 | Reliquary (Relicario) | Conseguir un talismán sagrado |
+| 17 | Demiplane (Semiplano) | Un espacio extradimensional propio |
+| 17 | Guildhall (Sede de gremio) | Dirigir un gremio con sus propias órdenes |
+| 17 | Sanctum (Sanctasanctórum) | Refugio sagrado con curación y protección |
+| 17 | War Room (Sala de guerra) | Comandar tenientes y un ejército |
+
+### Instalaciones de la Lanza
+
+Instalaciones propias de la campaña. Se construyen con oro y aprobación del DM, además de las reglas de arriba.
+
+#### Faro
+
+Una torre de luz que aleja la oscuridad de las tierras alrededor de tu Bastión. Es una **construcción mayor**: cuesta mucho más que una instalación normal.
+
+| Tamaño | Costo | Alcance |
+|---|---|---|
+| Pequeño | 20.000 po | Ilumina los alrededores del Bastión |
+| Mediano | 40.000 po | Ilumina un área mayor alrededor del Bastión |
+| Grande | 100.000 po | Un pilar de luz que ilumina unos **3 hexes** de radio |
+
+- **Necesita un núcleo de luz** para encenderse. Sin él, el faro está construido pero apagado. El núcleo se consigue en mesa: consulta con Dus-Kera' Tur, Guardián de la Luz.
+- La luz del faro se ve desde muy lejos: atrae viajeros y aliados, pero también a quienes viven en la oscuridad.
+
+!!! pendiente "Por completar (DM)"
+    Nivel mínimo del faro, la orden de Bastión que usa y sus beneficios en juego para cada tamaño.
 
 ## Turnos de Bastión
 

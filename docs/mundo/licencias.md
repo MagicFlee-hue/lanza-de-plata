@@ -82,6 +82,15 @@ Aaredale es una ciudad de paladines. Muchas cosas que en otra ciudad harías sin
 | **Taberna y espectáculos** | Vender alcohol o dar funciones | 75 po | Cierre al toque de queda, salvo permiso especial |
 | **Toque de queda** | Circular por la ciudad después de medianoche | 20 po al mes | Aval de un regente |
 
+## Obras y Bastiones
+
+*Emite: Barbol, Gran Mercader.* Ver [Bastiones](../documentos/bastiones.md).
+
+| Licencia | Permite | Costo | Requisito |
+|---|---|---|---|
+| **Construcción** | Levantar o ampliar una instalación especial adicional del Bastión. Un solo uso por obra | 10 % del costo de la obra + 10 % de tributo por excedente | Tener cupo libre y los PR y PT de la obra |
+| **Funcionamiento** | Poner en marcha la instalación al terminar la obra. Pago único | 4 turnos de mantenimiento de su rango (100 a 1.000 po) | Obra terminada |
+
 ## Sanciones
 
 | Falta | Pena |
