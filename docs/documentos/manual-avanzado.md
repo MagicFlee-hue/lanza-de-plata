@@ -181,6 +181,9 @@ Representan la fama del personaje por sus servicios a Aaredale y al Puño de los
 
 Además de oro y experiencia, los personajes reciben **Días de Descanso**. Se gastan en las actividades de esta sección. Antes o después de cada sesión puedes gastar hasta **20 días** en actividades, y cada actividad solo una vez por sesión. <span class="dm-consejo" data-tip="Decide en qué gastarás tus Días de Descanso antes de llegar a la mesa: así no pierdes tiempo de juego y aprovechas el límite de 20 días."></span>
 
+!!! info "Cómo se ganan"
+    Los Días de Descanso **no se ganan por sesión**: se ganan al **completar misiones**. El DM los da según la dificultad, normalmente **entre 5 y 25**, y más en las misiones grandes. Por ejemplo, la misión de lore de la Herida dio 32 Días de Descanso.
+
 ### 7.1 Ponerse al corriente
 
 Un curso intensivo del Puño de los Dioses que te sube al siguiente nivel y al siguiente tier. Solo está disponible para personajes de jugadores que ya tienen otro personaje en Tier 2, o al alcanzar 3.250 XP (marciales), 4.000 XP (medio lanzadores y brujos) o 5.000 XP (lanzadores completos).

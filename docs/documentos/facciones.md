@@ -46,6 +46,15 @@ El Zhentarim busca volverse omnipresente e ineludible, más rico y poderoso, y l
 - **Fidelidad:** inviertes **1 Punto de Renombre por cada punto de Fidelidad**. Puedes ganar como máximo **10 de Fidelidad al mes**. El DM también puede dar Fidelidad por misiones que sirvan a la facción.
 - Si dejas una facción o cambias de facción, pierdes toda tu Fidelidad en la anterior.
 
+### Si fallas la prueba de ingreso
+
+Cada facción pone su propia prueba para entrar. Si no la superas:
+
+1. Puedes volver a intentarlo después de **3 sesiones**.
+2. Si haces un **servicio a la facción** (una misión o un favor que el DM considere suficiente), puedes reintentarlo antes y con **ventaja**.
+3. Si un **padrino** de rango Agente o superior responde por ti, la CD de la prueba **baja en 2**.
+4. Al **tercer fallo**, la facción te cierra las puertas hasta que subas de tier.
+
 ## Rangos
 
 Todas las facciones usan los mismos cinco rangos, cada una con su propio nombre. Si tu Fidelidad baja del mínimo, pierdes el rango.

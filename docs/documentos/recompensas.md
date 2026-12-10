@@ -6,7 +6,7 @@ En La Lanza de Plata ganas tres monedas además del oro y la experiencia:
 |---|---|---|
 | **Puntos de Tesoro (PT)** | Al terminar cada sesión, según el tier | Tiradas en las [tablas de Tesoro](tesoro.md) |
 | **Puntos de Renombre (PR)** | Grandes hazañas, informes al Puño | Favores, revisiones, objetos a elección, [Fidelidad de facción](facciones.md) |
-| **Días de Descanso (DD)** | Al terminar cada sesión | Actividades entre sesiones y [turnos de Bastión](bastiones.md) |
+| **Días de Descanso (DD)** | Al completar una misión: de 5 a 25 o más, según la dificultad | Actividades entre sesiones y [turnos de Bastión](bastiones.md) |
 
 Todas las recompensas se anotan en tu hoja de registro.
 
