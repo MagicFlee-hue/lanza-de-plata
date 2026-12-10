@@ -14,6 +14,7 @@ Los trabajos de **Tier 3** solo se abren tras la misión de ascenso. Nada de col
 
 | Trabajo | Quién lo pidió | Estado |
 |---|---|---|
+| **La Herida:** destruir los tótems de cráneo de carnero y detener a Ruug, el Elegido del Carnero. *Misión de ascenso a Tier 3* | Bryomel | **Cumplido.** Ruug cayó. Groknak, del Refugio, dio su vida. Descansa, hermano de lanza |
 | Recuperar los cuadernos robados del taller de Barbol | Barbol y Ciuran Marka | Cumplido |
 | Escoltar la caravana de suministros al Refugio orco | Barbol | Cumplido |
 | Recolectar cuarzo resonante | Barbol (a cuenta de la factura) | Cumplido |
@@ -24,9 +25,7 @@ Los trabajos de **Tier 3** solo se abren tras la misión de ascenso. Nada de col
 | Trabajo | Quién paga | Estado |
 |---|---|---|
 | Rescatar a Seraphine, la madre de Ilyas, de las mazmorras de Shaarmid y sellar el eco del portal | Ciuran Marka y Barbol | **En curso** |
-| Destruir los tótems de cráneo de carnero alrededor de la Herida | Bryomel | Abierto |
-| Seguir la pista del Carnero hacia el este, "a las montañas donde la arena no deja de caer" | Bryomel y Grashna | Abierto |
-| Conseguir ingredientes para la cura de los orcos reclamados, ahora que el cráneo de Grishnak está en Aaredale | Thalassa y Stoney | Abierto |
+| Llevar a Aaredale lo traído de la Herida para la cura de los orcos reclamados, antes de que se deshaga | Thalassa y Stoney | Abierto |
 | Escoltar el envío de diamantes de Moria | Darbol | Abierto |
 | Averiguar por qué en las minas de Moria hay mineros desaparecidos y lámparas que no iluminan | Darbol, "socio" de la Fragua de Obsidiana | Abierto |
 | Proteger la instalación de las lámparas de prueba de la Ingeniería Arcana | Lissandra Noctis | Abierto |
@@ -54,14 +53,25 @@ Los trabajos de **Tier 3** solo se abren tras la misión de ascenso. Nada de col
 | Encontrar los mapas robados de las murallas | La milicia de Vespera |
 | Llevar braseros sagrados a las aldeas cercanas mientras el Faro siga apagado | Daeronn, "Portador de la Llama" |
 
-## Tier 3: bajo llave
+## Tier 3
 
-| Trabajo | Requisito | Estado |
+*Solo para quienes superaron una misión de ascenso.*
+
+| Trabajo | Quién paga | Estado |
 |---|---|---|
-| **La Herida**: enfrentar al Elegido del Carnero | Nivel 10. *Misión de ascenso a Tier 3.* | **En curso** |
+| **La cosa de los cuatro brazos:** seguir a la criatura que escapó de la Herida con dos brazos menos, hacia el este, "a las montañas donde la arena no deja de caer" | Bryomel y Grashna | Abierto |
+| **Lurag:** encontrar la ciudad del Carnero siguiendo la ruta grabada en la placa de piedra roja | Bryomel | Abierto |
+
+### Misiones de ascenso a Tier 3
+
+| Misión | Requisito |
+|---|---|
+| La Herida | **Superada** por la party del miércoles |
+| La Pirámide de Arena | Nivel 10 y permiso del Puño de los Dioses |
 
 ## Avisos breves
 
+- **El Refugio orco agradece** a los Hermanos de Lanza. *"Groknak corrió por Ushnak y murió por ustedes."* — Bryomel
 - **Se buscan copistas** para ordenar el Archivo del Bastión. Paga: conocimiento y, a veces, té. *Pregunte por El Magic'o.*
 - **Se busca experto en runas.** Paga generosa en Vales de la Casa Barbol. *"¡Una oportunidad única, socio!"*
 - **Recordatorio de la Cancillería:** portar armas desenvainadas dentro de las murallas exige [licencia](licencias.md) (25 po). La milicia de Vespera ya multó a tres expedicionarios esta semana. *No diremos quiénes. Uno era goliat.*
@@ -70,5 +80,7 @@ Los trabajos de **Tier 3** solo se abren tras la misión de ascenso. Nada de col
 
 !!! note "Nota del Editor"
     Si traen de vuelta a Seraphine, esta gaceta paga la primera ronda en La Lanza de Plata. Si vuelven con la cabeza de alguien de Shaarmid, por favor no la traigan a la redacción.
+
+    Y a quien volvió de la Herida después de morirse en ella: bienvenida de vuelta. Esta redacción le guarda la primera página.
 
     *– T. G. (Protegido de la Trinidad)*

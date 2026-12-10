@@ -45,4 +45,18 @@ Cuando Valerius cayó, apareció **Mystra** en persona, decidida a destruir la C
 - **Xal'Arath es el héroe del momento.** Hay quien pide un asiento para él entre los 13.
 - **La factura de Barbol:** el círculo de Shaarmid le costó un año de trabajo, y le pasó a la Lanza una cuenta de **250.000 po**. Acepta favores, "porque es un elefante razonable".
 
+## La Herida
+
+El Carnero tiene nombre: **Bagamul**, la voz de Gruumsh que reclama a los orcos y les deja los ojos negros. Su ciudad es **Lurag**, al este, en las montañas donde la arena no deja de caer.
+
+Su campeón, **Ruug, el Elegido del Carnero**, levantó tótems de cráneo de carnero alrededor de **la Herida**. La party del miércoles bajó a enfrentarlo como misión de ascenso a Tier 3:
+
+- **Ruug murió** y la Herida quedó destruida. La prueba de ascenso quedó **superada**.
+- **Lissandra murió en la pelea y la trajeron de vuelta.** Con un punto de vida cantó una canción orca que despertó a varios reclamados y frenó a Ruug.
+- **Groknak**, el orco del Refugio que acompañaba a la party, **murió protegiendo a Daeronn**. El Refugio lo despidió con una pira.
+- **Miltadur**, una criatura de Bagamul con cuatro brazos, **escapó** hacia el este con dos brazos menos.
+- Entre el botín apareció una **placa de piedra roja** con la ruta grabada hacia Lurag.
+
+El Refugio orco nombró a la party **Hermanos de Lanza**, y seis de sus guerreros los acompañan desde entonces.
+
 Los trabajos abiertos de hoy están en el [Tablón de la Lanza](tablon.md).

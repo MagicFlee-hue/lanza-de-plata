@@ -83,6 +83,7 @@ nav:
       - Licencias de Aaredale: mundo/licencias.md
   - La Gaceta:
       - gaceta/index.md
+      - "Diciembre: la Herida se cerró": gaceta/diciembre.md
       - Edición especial: gaceta/edicion-especial.md
   - Manuales:
       - documentos/index.md

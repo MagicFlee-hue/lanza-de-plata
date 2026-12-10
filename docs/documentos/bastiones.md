@@ -53,7 +53,7 @@ Por ejemplo, una instalación Amplia de Tier 2-A cuesta 4.000 po de obra + 400 p
 
 ### Construir desde cero
 
-| Rango | Nivel | PR (gasto) | PT (gasto) | Estrecha (20 días) | Amplia (45 días) | Enorme (125 días) | Mantenimiento por turno |
+| Rango | Nivel | PR (gasto) | PT (gasto) | Estrecha (3 turnos) | Amplia (7 turnos) | Enorme (18 turnos) | Mantenimiento por turno |
 |---|---|---|---|---|---|---|---|
 | Tier 2-A | 5 | 20 | 12 | 2.000 po | 4.000 po | 12.000 po | 25 po |
 | Tier 2-B | 9 | 20 | 25 | 4.000 po | 8.000 po | 24.000 po | 50 po |
@@ -64,7 +64,7 @@ Por ejemplo, una instalación Amplia de Tier 2-A cuesta 4.000 po de obra + 400 p
 
 Ampliar una instalación adicional no gasta PR ni PT ni ocupa otro cupo. Pagas el oro, una licencia de construcción y el tributo. Al final, el total en oro y días es el mismo que construir el tamaño mayor desde cero.
 
-| Rango | Estrecha → Amplia (25 días) | Amplia → Enorme (80 días) | Estrecha → Enorme (105 días) |
+| Rango | Estrecha → Amplia (4 turnos) | Amplia → Enorme (12 turnos) | Estrecha → Enorme (15 turnos) |
 |---|---|---|---|
 | Tier 2-A | 2.000 po | 8.000 po | 10.000 po |
 | Tier 2-B | 4.000 po | 16.000 po | 20.000 po |
@@ -78,6 +78,7 @@ Esta tabla es solo para las instalaciones adicionales. Las que te da tu nivel si
 - **Sin duplicados:** no puedes tener dos instalaciones especiales iguales, salvo las que el manual permite repetir (como los Barracones).
 - **Demoler:** puedes demoler una instalación adicional, pero no se reembolsa nada (oro, PR, PT, licencias ni tributo). El cupo queda libre y la nueva paga todo desde cero. No se cambian gratis al subir de nivel, como las de tu nivel.
 - **Bastiones combinados:** todo es individual. No se suman ni se transfieren PR o PT entre jugadores, los cupos son personales y cada instalación tiene un solo dueño, que es el único que le da órdenes.
+- **Duración de la obra:** se mide en **turnos de Bastión**, de 7 Días de Descanso cada uno. Los días del manual se redondean hacia arriba: 20 días son 3 turnos, 45 son 7, 125 son 18, y las ampliaciones de 25, 80 y 105 días son 4, 12 y 15 turnos. La obra solo avanza en los turnos que juegas.
 - **Durante la obra:** si construyes desde cero, la instalación no funciona hasta terminar y tener su licencia de funcionamiento. Si amplías, sigue funcionando con su tamaño actual hasta que termine la obra.
 - **Una obra a la vez:** no puedes empezar otra construcción o ampliación hasta terminar la que tienes en curso.
 - **Mantenimiento:** se paga al inicio de cada turno de Bastión (tabla de arriba). Si no lo pagas, la instalación queda inactiva hasta saldar la deuda.
@@ -85,6 +86,9 @@ Esta tabla es solo para las instalaciones adicionales. Las que te da tu nivel si
 ## Catálogo de instalaciones especiales
 
 Estas son las instalaciones especiales del **Dungeon Master's Guide 2024**, por el nivel en que se desbloquean. Los requisitos, tamaños y órdenes completos están en el manual. Las de facción están en *Heroes of Faerûn*, capítulo 6.
+
+!!! info "Precios de la campaña"
+    Cuando una instalación fabrica, compra o vende (herrería, almacén, laboratorio, establo…), usa los **precios de Aaredale** del [Mercado](mercado.md), no los del manual. Lo mismo para los materiales que pide una orden.
 
 | Nivel | Instalación | Para qué sirve |
 |---|---|---|
