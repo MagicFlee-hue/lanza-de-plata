@@ -10,6 +10,8 @@ En La Lanza de Plata ganas tres monedas además del oro y la experiencia:
 
 Todas las recompensas se anotan en tu hoja de registro.
 
+Si diriges mesas, también ganas **Puntos de DM**: mira las [Recompensas para los DMs](recompensas-dm.md).
+
 ## Intercambios
 
 Los intercambios van en un solo sentido: entregas lo de la izquierda y recibes lo de la derecha.

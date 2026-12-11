@@ -1,0 +1,64 @@
+{
+  "imagen": "mapa.jpg",
+  "ancho": 1345,
+  "alto": 656,
+  "calibracion": {
+    "nota": "Dos puntos con coordenada conocida. Con uno solo, el mapa no muestra coordenadas.",
+    "puntos": [
+      { "px": [700, 202], "coordenada": "81290", "lugar": "Aaredale" }
+    ]
+  },
+  "capas": [
+    { "id": "ciudad", "nombre": "Ciudades", "color": "#f2d38a", "forma": "circulo", "visible": true },
+    { "id": "lugar", "nombre": "Lugares", "color": "#9fd07a", "forma": "rombo", "visible": true },
+    { "id": "mision", "nombre": "Misiones del Tablón", "color": "#e8a33d", "forma": "pergamino", "visible": true },
+    { "id": "historia", "nombre": "Crónicas", "color": "#c46a6a", "forma": "espadas", "visible": false }
+  ],
+  "marcadores": [
+    {
+      "capa": "ciudad", "nombre": "Aaredale", "px": [700, 202], "tier": "T1",
+      "texto": "La ciudad capital, en el centro de la meseta de Shaar. En lo alto del Bastión de Danerion arde el Faro de Luz.",
+      "enlace": "aaredale.md"
+    },
+    {
+      "capa": "lugar", "nombre": "Refugio orco", "px": [768, 152], "tier": "T1",
+      "texto": "El pueblo que construye Bryomel, el orco de luz, lejos de la mirada de Gruumsh. Aquí despidieron a Groknak.",
+      "enlace": "cronicas.md#la-herida"
+    },
+    {
+      "capa": "ciudad", "nombre": "Shaarmid", "px": [823, 163], "tier": "T2",
+      "texto": "Ciudad de altos elfos, gobernada por Miranda y Galán de la Rosa. En guerra con La Lanza de Plata.",
+      "enlace": "cronicas.md#la-guerra-de-shaarmid"
+    },
+    {
+      "capa": "ciudad", "nombre": "Moria", "px": [487, 430], "tier": "T2",
+      "texto": "El reino enano bajo la montaña, del Rey Morgrim, Hijo de la Forja. Darbol lleva allí los negocios de su hermano.",
+      "enlace": "cronicas.md#el-viaje-a-moria"
+    },
+    {
+      "capa": "mision", "nombre": "Rescatar a Seraphine", "px": [833, 176], "tier": "T2", "estado": "En curso",
+      "texto": "Sacar a Seraphine, la madre de Ilyas, de las mazmorras de Shaarmid y sellar el eco del portal. Pagan Ciuran Marka y Barbol.",
+      "enlace": "tablon.md#tier-2"
+    },
+    {
+      "capa": "mision", "nombre": "Los mineros de Moria", "px": [499, 442], "tier": "T2", "estado": "Abierto",
+      "texto": "Averiguar por qué en las minas de Moria hay mineros desaparecidos y lámparas que no iluminan. Paga Darbol.",
+      "enlace": "tablon.md#tier-2"
+    },
+    {
+      "capa": "mision", "nombre": "Escoltar los diamantes de Moria", "px": [476, 442], "tier": "T2", "estado": "Abierto",
+      "texto": "Escoltar el envío de diamantes de Moria hasta Aaredale. Paga Darbol.",
+      "enlace": "tablon.md#tier-2"
+    },
+    {
+      "capa": "historia", "nombre": "La guerra de Shaarmid", "px": [812, 150], "tier": "T2", "estado": "Victoria",
+      "texto": "La Lanza marchó con el Puño de los Dioses contra los MuchaFlecha. Después vino el golpe de estado: 1.300 elfos y 200 prisioneros cruzaron a Aaredale por el círculo de Barbol.",
+      "enlace": "cronicas.md#la-guerra-de-shaarmid"
+    },
+    {
+      "capa": "historia", "nombre": "La Bóveda del Sacrificio", "px": [688, 214], "tier": "T2", "estado": "Victoria amarga",
+      "texto": "Treinta expedicionarios bajaron a las antiguas minas de plata de Aaredale con Sir Alaric y la Corona. La Corona estalló, Sir Alaric murió y el Faro se apagó.",
+      "enlace": "cronicas.md#la-boveda-del-sacrificio"
+    }
+  ]
+}

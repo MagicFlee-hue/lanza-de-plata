@@ -1,8 +1,12 @@
 # El mapa
 
-![Mapa de la campaña: Aaredale, el Refugio orco, Shaarmid y Moria, con las líneas de cada tier](../assets/img/mapa.jpg){ .ilustracion }
+<div id="mapa-lanza" markdown="0">
+  <noscript><img src="../../assets/img/mapa.jpg" alt="Mapa de la campaña: Aaredale, el Refugio orco, Shaarmid y Moria, con las líneas de cada tier"></noscript>
+</div>
 
-[Ver el mapa en tamaño completo](../assets/img/mapa.jpg){ target=_blank }
+Arrastra para moverte y usa la rueda o los botones para acercarte. Haz clic en un marcador para ver qué hay y abrir su página. En el panel de la derecha puedes **buscar un lugar** y **prender o apagar capas**: ciudades, lugares, misiones del Tablón y crónicas. El botón ⛶ abre el mapa en pantalla completa.
+
+[Ver el mapa como imagen](../assets/img/mapa.jpg){ target=_blank }
 
 Cada hex mide **25 millas**, cerca de un día de viaje a pie. **Solo puedes explorar las zonas de tu tier.** <span class="dm-consejo" data-tip="Para proponerle un destino al DM, dale la coordenada de 5 dígitos del punto. Por ejemplo, Aaredale está en 81290. Cómo se leen está en el Manual avanzado."></span>
 
@@ -21,4 +25,6 @@ Cada hex mide **25 millas**, cerca de un día de viaje a pie. **Solo puedes expl
 - **Moria:** al suroeste, más allá de la línea morada.
 
 !!! pendiente "Por completar (DM)"
-    Si tienes el mapa en mayor resolución, súbelo como `docs/assets/img/mapa.jpg` y se reemplaza solo. Agrega aquí las reglas de viaje: ritmo por hex, encuentros aleatorios y peligros de viajar en la oscuridad.
+    - Subir el mapa en mayor resolución y sin nombres escritos encima (los nombres ya salen en los marcadores).
+    - Una segunda coordenada conocida, además de Aaredale (81290), para que el mapa muestre la coordenada de cualquier punto.
+    - Las reglas de viaje: ritmo por hex, encuentros aleatorios y peligros de viajar en la oscuridad.

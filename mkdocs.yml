@@ -38,6 +38,7 @@ extra_css:
 extra_javascript:
   - assets/js/lanza.js
   - assets/js/ficha.js
+  - assets/js/mapa.js
 
 plugins:
   - search:
@@ -90,6 +91,7 @@ nav:
       - Manual básico: documentos/manual-basico.md
       - Manual avanzado: documentos/manual-avanzado.md
       - Recompensas: documentos/recompensas.md
+      - Recompensas para los DMs: documentos/recompensas-dm.md
       - Tesoro: documentos/tesoro.md
       - Tesoro de las facciones: documentos/tesoro-facciones.md
       - Mercado: documentos/mercado.md
