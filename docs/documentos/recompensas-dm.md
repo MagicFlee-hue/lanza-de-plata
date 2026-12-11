@@ -6,11 +6,8 @@ Dirigir mesas en La Lanza de Plata tiene premio. Cada sesión que diriges te da 
 
 - Ganas **1 Punto de DM por hora de sesión**, hasta un máximo de **3 por sesión**. Se acumulan.
 - Los Puntos de DM **valen como Puntos de Renombre** en la mayoría de los intercambios de [Recompensas](recompensas.md), pero no se pueden combinar con PR en un mismo intercambio.
-- También ganas **Días de Descanso**, que asignas al personaje que quieras.
+- Ganas **2 Días de Descanso** por cada sesión dirigida, que asignas al personaje que quieras. Son pocos a propósito: los Días de Descanso son el recurso más valioso de la campaña.
 - Anota cada sesión dirigida en la hoja de registro: fecha, duración, mesa y lo que se repartió.
-
-!!! pendiente "Por completar (DM)"
-    Cuántos Días de Descanso gana el DM por sesión. Propuesta: los mismos que reparte la misión que dirigió.
 
 ### Punto de Lore
 
