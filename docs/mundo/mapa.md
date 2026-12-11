@@ -1,3 +1,8 @@
+---
+hide:
+  - toc
+---
+
 # El mapa
 
 <div id="mapa-lanza" markdown="0">

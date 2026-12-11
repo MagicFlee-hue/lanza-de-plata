@@ -145,14 +145,15 @@
         var d = L.DomUtil.create("div", "lz-mapa-panel");
         L.DomEvent.disableClickPropagation(d);
         L.DomEvent.disableScrollPropagation(d);
-        var h = '<input type="search" class="lz-mapa-buscar" placeholder="Buscar un lugar…" aria-label="Buscar un lugar en el mapa">';
+        var h = '<details open><summary>Buscar y capas</summary><input type="search" class="lz-mapa-buscar" placeholder="Buscar un lugar…" aria-label="Buscar un lugar en el mapa">';
         h += '<ul class="lz-mapa-sugerencias" hidden></ul><fieldset><legend>Capas</legend>';
         (datos.capas || []).forEach(function (c) {
           h += '<label><input type="checkbox" data-capa="' + esc(c.id) + '"' + (c.visible !== false ? " checked" : "") + '> ' +
                '<span class="lz-pin lz-pin--' + esc(c.forma) + ' lz-pin--mini" style="--pin:' + esc(c.color) + '"></span> ' + esc(c.nombre) + "</label>";
         });
-        h += "</fieldset>";
+        h += "</fieldset></details>";
         d.innerHTML = h;
+        if (window.innerWidth < 700) d.querySelector("details").removeAttribute("open");
 
         d.querySelectorAll("input[data-capa]").forEach(function (cb) {
           cb.addEventListener("change", function () {
